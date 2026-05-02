@@ -1,0 +1,79 @@
+/* the social media links section */
+.social-section {
+  padding: 100px 0;
+  background-color: var(--darkblue);
+}
+
+/* the quote box at the top */
+.social-quote {
+  border-left: 3px solid var(--red);
+  padding-left: 20px;
+  margin-bottom: 50px;
+}
+
+.social-quote p {
+  font-size: 20px;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.social-quote cite {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--orange);
+  font-style: normal;
+}
+
+/* the grid of social cards */
+.social-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* each social media card — the whole thing is a clickable link */
+.social-card {
+  flex: 1;
+  min-width: 200px;
+  background-color: var(--cardblue);
+  border: 1px solid var(--linegrey);
+  border-top: 2px solid var(--red);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-card:hover {
+  border-top-color: var(--orange);
+}
+
+/* the emoji icon */
+.social-icon {
+  font-size: 30px;
+  margin-bottom: 6px;
+}
+
+/* the platform name like Instagram */
+.social-platform {
+  font-family: 'Russo One', sans-serif;
+  font-size: 18px;
+  color: var(--white);
+}
+
+/* the @handle */
+.social-handle {
+  font-size: 13px;
+  color: var(--grey);
+}
+
+/* the follower count */
+.social-count {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--orange);
+}

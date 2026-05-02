@@ -1,0 +1,124 @@
+/* the navigation bar at the top of the page */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: #0A0E1A;
+  border-bottom: 2px solid var(--red);
+  padding: 16px 20px;
+}
+
+/* flex to put logo on left and links on right */
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* the MV1 logo text */
+.nav-logo {
+  font-family: 'Russo One', sans-serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--white);
+}
+
+/* the red "1" in the logo */
+.nav-logo span {
+  color: var(--red);
+}
+
+/* the list of nav links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+/* each nav link */
+.nav-links a {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+/* nav link when you hover over it */
+.nav-links a:hover {
+  color: var(--orange);
+}
+
+/* hamburger button */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 22px;
+  height: 2px;
+  background-color: var(--white);
+}
+
+/* dropdown menu */
+.nav-dropdown {
+  display: flex;
+  flex-direction: column;
+  background-color: #0A0E1A;
+  padding: 10px 20px;
+  border-top: 1px solid var(--red);
+}
+
+.nav-dropdown a {
+  padding: 12px 0;
+  color: var(--grey);
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .nav-links.desktop {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+}
+/* dropdown container */
+.nav-dropdown {
+  display: flex;
+  flex-direction: column;
+  background-color: #0A0E1A;
+  padding: 8px 20px 16px;
+  border-top: 1px solid var(--red);
+}
+
+/* each item wrapper */
+.nav-dropdown div {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* links */
+.nav-dropdown a {
+  display: block;
+  padding: 12px 0;
+  color: var(--grey);
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* hover */
+.nav-dropdown a:hover {
+  color: var(--orange);
+}

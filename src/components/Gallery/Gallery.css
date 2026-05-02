@@ -1,0 +1,58 @@
+/* the gallery section */
+.gallery-section {
+  padding: 100px 0;
+  background-color: var(--darkblue);
+}
+
+/* the grid of photo cards */
+.gallery-grid {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* each photo card */
+.gallery-card {
+  flex: 1;
+  min-width: 160px;
+  height: 200px;
+  background-color: var(--cardblue);
+  border: 1px solid var(--linegrey);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* the big emoji in the middle of each card */
+.gallery-icon {
+  font-size: 50px;
+}
+
+/* the text info at the bottom of each card */
+.gallery-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 14px;
+  background-color: rgba(10, 14, 26, 0.85);
+}
+
+/* the event type like "Race" or "Record" */
+.gallery-event {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+/* the photo caption */
+.gallery-caption {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+  margin-top: 4px;
+}
